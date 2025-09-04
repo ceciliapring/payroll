@@ -1,0 +1,16 @@
+<?php
+$a = 10;
+$b = 20;
+$c = 30;
+$d = 40;
+
+$additional = $a + $b;
+$subraction = $c - $b;
+$multiplication = $a * $d;
+$division = $d / $b;
+
+echo "<br>the additional is: $a + $b: $additional";
+echo "<br>the subraction is: $c - $b: $subtraction";
+echo "<br>the multiplication is: $a * $d: $multiplication";
+echo "<br>the division is: $d / $b: $division";
+?>
